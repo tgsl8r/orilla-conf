@@ -1,0 +1,8 @@
+[package]
+name = "orilla-conf"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+orilla = { git = "https://git.sr.ht/~hokiegeek/orilla", branch = "main" }
